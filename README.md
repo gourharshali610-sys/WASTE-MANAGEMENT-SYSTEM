@@ -1,2 +1,3 @@
-# WASTE-MANAGEMENT-SYSTEM
-SMART WASTE MANAGEMENT SYSTEM : focuses on waste segregation, disposal and improve sanitation system.
+## Project Demo Video
+
+https:/gourharshali610-sys/github.com//WASTE-MANAGEMENT-SYSTEM/blob/main/Day-01/project-demo.mp4
