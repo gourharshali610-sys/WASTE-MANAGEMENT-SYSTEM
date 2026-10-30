@@ -1,3 +1,3 @@
 ## Project Demo Video
 
-https:/gourharshali610-sys/github.com//WASTE-MANAGEMENT-SYSTEM/blob/main/Day-01/project-demo.mp4
+https:/gourharshali610-sys/github.com//WASTE-MANAGEMENT-SYSTEM/blob/main/Project-Demo.mp4.mp4
